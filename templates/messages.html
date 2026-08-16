@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Create Messages</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='static.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Hello {{ name }}!</h1>
+
+    <p>Now create your sorry messages.</p>
+
+    <div class="card-box">
+
+        <form action="/style" method="POST" enctype="multipart/form-data">
+
+            <input
+                type="hidden"
+                name="name"
+                value="{{ name }}"
+            >
+
+            <h2>Message 1</h2>
+
+            <textarea
+                name="message1"
+                placeholder="Write your first sorry message..."
+                rows="4"
+                required
+            ></textarea>
+
+
+            <h2>Message 2</h2>
+
+            <textarea
+                name="message2"
+                placeholder="Write your second sorry message..."
+                rows="4"
+                required
+            ></textarea>
+
+
+            <h2>Message 3</h2>
+
+            <textarea
+                name="message3"
+                placeholder="Write your third sorry message..."
+                rows="4"
+                required
+            ></textarea>
+
+
+            <h2>Personal Note ❤️</h2>
+
+            <textarea
+                name="note"
+                placeholder="Write your personal note..."
+                rows="6"
+                required
+            ></textarea>
+
+
+            <h2>Personalized Video 🎥</h2>
+
+            <input
+                type="file"
+                name="video"
+                accept="video/*"
+            >
+
+            <p class="small-text">
+                Optional — upload a personal video.
+            </p>
+
+
+            <button type="submit">
+                Choose Style
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

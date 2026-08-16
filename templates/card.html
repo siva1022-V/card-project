@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Your Personal Card</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='static.css') }}">
+</head>
+
+<body class="{{ style }}">
+
+<div class="container">
+
+    <div class="card-header">
+
+        {% if style == "romantic" %}
+            <div class="big-emoji">💙 ✨ 💕</div>
+        {% else %}
+            <div class="big-emoji">❤️ 💕</div>
+        {% endif %}
+
+        <h1>For {{ name }}</h1>
+
+        <p>A little message from my heart</p>
+
+    </div>
+
+
+    <div class="final-card">
+
+        <div class="message-box">
+            {{ message1 }}
+        </div>
+
+
+        <div class="message-box">
+            {{ message2 }}
+        </div>
+
+
+        <div class="message-box">
+            {{ message3 }}
+        </div>
+
+
+        <div class="note-box">
+
+            <h2>
+                Personal Note ❤️
+            </h2>
+
+            <p>
+                {{ note }}
+            </p>
+
+        </div>
+
+
+        {% if video %}
+
+        <div class="video-box">
+
+            <h2>Personalized Video 🎥</h2>
+
+            <video controls playsinline>
+
+                <source
+                    src="{{ url_for('static', filename='uploads/' + video) }}"
+                >
+
+                Your browser does not support video.
+
+            </video>
+
+        </div>
+
+        {% endif %}
+
+
+        <div class="share-box">
+
+            <h2>🔗 Personal Link</h2>
+
+            <input
+                type="text"
+                value="{{ share_url }}"
+                readonly
+                id="shareLink"
+            >
+
+            <button onclick="copyLink()">
+                Copy Personal Link
+            </button>
+
+
+            <h2>📱 Custom QR Code</h2>
+
+            <p>
+                Scan this QR code to open the card
+            </p>
+
+            <img
+                class="qr-code"
+                src="{{ url_for('static', filename='qr/' + qr_filename) }}"
+                alt="QR Code"
+            >
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function copyLink() {
+
+    const link = document.getElementById("shareLink");
+
+    navigator.clipboard.writeText(link.value);
+
+    alert("Personal link copied!");
+
+}
+
+</script>
+
+</body>
+
+</html>

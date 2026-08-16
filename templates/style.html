@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Choose Style</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='static.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Preview & Choose Style</h1>
+
+    <p>Pick a style — this is how it will look</p>
+
+
+    <div class="style-preview cute-preview">
+
+        <div class="emoji">
+            ❤️ 💕
+        </div>
+
+        <h1>For {{ name }}</h1>
+
+        <p>A little message from my heart</p>
+
+    </div>
+
+
+    <div class="style-buttons">
+
+        <form action="/final" method="POST">
+
+            <input type="hidden" name="name" value="{{ name }}">
+            <input type="hidden" name="message1" value="{{ message1 }}">
+            <input type="hidden" name="message2" value="{{ message2 }}">
+            <input type="hidden" name="message3" value="{{ message3 }}">
+            <input type="hidden" name="note" value="{{ note }}">
+            <input type="hidden" name="video" value="{{ video }}">
+
+            <button
+                class="style-button"
+                type="submit"
+                name="style"
+                value="cute"
+            >
+                ❤️💕
+                <br>
+                Cute & Sweet
+                <small>Warm & Adorable</small>
+            </button>
+
+        </form>
+
+
+        <form action="/final" method="POST">
+
+            <input type="hidden" name="name" value="{{ name }}">
+            <input type="hidden" name="message1" value="{{ message1 }}">
+            <input type="hidden" name="message2" value="{{ message2 }}">
+            <input type="hidden" name="message3" value="{{ message3 }}">
+            <input type="hidden" name="note" value="{{ note }}">
+            <input type="hidden" name="video" value="{{ video }}">
+
+            <button
+                class="style-button romantic"
+                type="submit"
+                name="style"
+                value="romantic"
+            >
+                💙 ✨ 💕
+                <br>
+                Romantic One
+                <small>Dark & Heartfelt</small>
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

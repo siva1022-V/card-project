@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Create Your Card</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='static.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Create Your Personalized Card</h1>
+
+    <p>Let's create something special.</p>
+
+    <div class="card-box">
+
+        <h2>Who do you want to send this card to?</h2>
+
+        <form action="/next" method="POST">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Enter their name"
+                required
+            >
+
+            <button type="submit">
+                Next
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

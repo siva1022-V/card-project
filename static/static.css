@@ -1,0 +1,293 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #241326;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.container {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.card-box {
+    background: white;
+    color: #241326;
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 40px 25px;
+    border-radius: 30px;
+}
+
+.card-box h2 {
+    margin-top: 25px;
+}
+
+input[type="text"],
+textarea {
+    width: 90%;
+    padding: 18px;
+    margin-top: 15px;
+    font-size: 18px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="file"] {
+    width: 90%;
+    padding: 15px;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+button {
+    width: 90%;
+    padding: 18px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 15px;
+    background: #d83b82;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.small-text {
+    font-size: 14px;
+    color: #777;
+}
+
+
+.style-preview {
+    max-width: 500px;
+    min-height: 500px;
+    margin: 40px auto;
+    padding: 100px 30px;
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cute-preview {
+    background: white;
+    color: #241326;
+    border: 4px solid #f3a4c8;
+}
+
+.romantic-preview {
+    background: #090718;
+    color: white;
+    border: 4px solid #c68cff;
+}
+
+.emoji {
+    font-size: 60px;
+}
+
+.style-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.style-buttons form {
+    width: 280px;
+}
+
+.style-button {
+    width: 100%;
+    min-height: 130px;
+    background: white;
+    color: #241326;
+    border: 3px solid #f3a4c8;
+}
+
+.style-button small {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.style-button.romantic {
+    background: white;
+    color: #241326;
+}
+
+
+.card-header {
+    margin-bottom: 40px;
+}
+
+.big-emoji {
+    font-size: 65px;
+}
+
+.final-card {
+    max-width: 800px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 30px;
+}
+
+.cute .final-card {
+    background: white;
+    color: #241326;
+    border: 4px solid #f3a4c8;
+}
+
+.romantic .final-card {
+    background: #090718;
+    color: white;
+    border: 4px solid #c68cff;
+}
+
+.message-box {
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 20px;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.cute .message-box {
+    background: #f5edf2;
+}
+
+.romantic .message-box {
+    background: #6e4b87;
+}
+
+.note-box {
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 25px;
+}
+
+.cute .note-box {
+    background: #f7edf4;
+}
+
+.romantic .note-box {
+    background: #754e91;
+}
+
+.note-box h2 {
+    margin-top: 0;
+}
+
+.note-box p {
+    line-height: 1.6;
+}
+
+.video-box {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 25px;
+}
+
+.cute .video-box {
+    background: #f7edf4;
+}
+
+.romantic .video-box {
+    background: #754e91;
+}
+
+.video-box video {
+    width: 100%;
+    max-width: 650px;
+    border-radius: 20px;
+    margin-top: 15px;
+}
+
+
+.share-box {
+    margin-top: 40px;
+    padding: 30px;
+    border-radius: 25px;
+}
+
+.cute .share-box {
+    background: #f7edf4;
+}
+
+.romantic .share-box {
+    background: #754e91;
+}
+
+.share-box input {
+    width: 90%;
+    background: white;
+}
+
+.share-box button {
+    max-width: 500px;
+}
+
+.qr-code {
+    width: 280px;
+    height: 280px;
+    margin-top: 20px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 30px 12px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .card-box {
+        padding: 25px 15px;
+        margin: 30px auto;
+    }
+
+    .final-card {
+        padding: 20px 12px;
+    }
+
+    .qr-code {
+        width: 230px;
+        height: 230px;
+    }
+
+    .style-buttons form {
+        width: 90%;
+    }
+
+}
