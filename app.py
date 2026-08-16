@@ -19,7 +19,7 @@ app.config["UPLOAD_FOLDER"] = UPLOAD_FOLDER
 # Public HTTPS URL
 PUBLIC_URL = os.environ.get(
     "PUBLIC_URL",
-    "https://localhost:5000"
+    "https://card-project-jvuj.onrender.com"
 )
 
 
